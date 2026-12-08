@@ -1,7 +1,7 @@
 {
-  "version": "1.0.1",
-  "notes": "What's new in 1.0.1:\n- Fixed false \"download completed\" reports: a download now counts as complete only after its file size is verified\n- Fixed the top bar sitting too close to the phone status bar\n- The finished screen now shows the real final values (100%, full size)\n- New: live system notifications for downloads with progress bar, percentage, remaining time, and working Pause / Resume / Cancel buttons",
-  "download_url": "https://github.com/ahmed2252003/model-video-downloader-releases/releases/download/v1.0.1/ModelVideoDownloader.apk",
-  "size_bytes": 64442069,
+  "version": "1.0.2",
+  "notes": "What's new in 1.0.2:\n- Permanent release signing: from this version on, every update installs cleanly over the previous one\n- Includes everything from 1.0.1: verified download completions, top-bar spacing fix, live download notifications with Pause / Resume / Cancel\nNote: if you have 1.0.0 or 1.0.1 installed, uninstall it once before installing 1.0.2 \u2014 after that, updates arrive in-app.",
+  "download_url": "https://github.com/ahmed2252003/model-video-downloader-releases/releases/download/v1.0.2/ModelVideoDownloader.apk",
+  "size_bytes": 64446473,
   "force": false
 }
