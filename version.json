@@ -1,5 +1,7 @@
 {
-  "version": "1.1.0",
-  "notes": "VERIFICATION TEST manifest — proves the Android app shows the update dialog from this live feed. Not a real release.",
-  "download_url": "https://github.com/ahmed2252003/model-video-downloader-releases/releases/download/v1.1.0/ModelVideoDownloader.apk"
+  "version": "0.1.0",
+  "notes": "Current Android release of Model Video Downloader. This file is the app's live update feed: when a newer version is published here, the app offers it in-app.",
+  "download_url": "https://github.com/ahmed2252003/model-video-downloader-releases/releases/download/v0.1.0/ModelVideoDownloader.apk",
+  "size_bytes": 103383859,
+  "force": false
 }
