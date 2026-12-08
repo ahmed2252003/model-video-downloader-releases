@@ -1,7 +1,7 @@
 {
-  "version": "0.1.0",
-  "notes": "Current Android release of Model Video Downloader. This file is the app's live update feed: when a newer version is published here, the app offers it in-app.",
-  "download_url": "https://github.com/ahmed2252003/model-video-downloader-releases/releases/download/v0.1.0/ModelVideoDownloader.apk",
-  "size_bytes": 103383859,
+  "version": "1.1.0",
+  "notes": "VERIFICATION TEST manifest — proves the Android update screen, its in-app download and the grace policy from this live feed. Not a real release.",
+  "download_url": "https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.06/yt-dlp_linux",
+  "size_bytes": 41146552,
   "force": false
 }
