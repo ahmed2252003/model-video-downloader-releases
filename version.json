@@ -3,5 +3,5 @@
   "notes": "VERIFICATION TEST manifest — proves the Android update screen, its in-app download and the grace policy from this live feed. Not a real release.",
   "download_url": "https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.06/yt-dlp_linux",
   "size_bytes": 41146552,
-  "force": false
+  "force": true
 }
