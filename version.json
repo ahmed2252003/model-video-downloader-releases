@@ -1,7 +1,7 @@
 {
-  "version": "1.0.0",
-  "notes": "Current Android release of Model Video Downloader. This file is the app's live update feed: when a newer version is published here, the app offers it in-app.",
-  "download_url": "https://github.com/ahmed2252003/model-video-downloader-releases/releases/download/v1.0.0/ModelVideoDownloader.apk",
-  "size_bytes": 103383859,
+  "version": "1.0.1",
+  "notes": "What's new in 1.0.1:\n- Fixed false \"download completed\" reports: a download now counts as complete only after its file size is verified\n- Fixed the top bar sitting too close to the phone status bar\n- The finished screen now shows the real final values (100%, full size)\n- New: live system notifications for downloads with progress bar, percentage, remaining time, and working Pause / Resume / Cancel buttons",
+  "download_url": "https://github.com/ahmed2252003/model-video-downloader-releases/releases/download/v1.0.1/ModelVideoDownloader.apk",
+  "size_bytes": 64442069,
   "force": false
 }
