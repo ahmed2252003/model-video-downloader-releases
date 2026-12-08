@@ -1,7 +1,7 @@
 {
-  "version": "0.1.0",
+  "version": "1.0.0",
   "notes": "Current Android release of Model Video Downloader. This file is the app's live update feed: when a newer version is published here, the app offers it in-app.",
-  "download_url": "https://github.com/ahmed2252003/model-video-downloader-releases/releases/download/v0.1.0/ModelVideoDownloader.apk",
+  "download_url": "https://github.com/ahmed2252003/model-video-downloader-releases/releases/download/v1.0.0/ModelVideoDownloader.apk",
   "size_bytes": 103383859,
   "force": false
 }
