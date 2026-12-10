@@ -1,7 +1,7 @@
 {
-  "version": "1.0.8",
-  "notes": "What's new in 1.0.8:\n- Fixed: installing an update from inside the app could fail at the very last step (the app even closed with an error on some phones) — the install button now uses several install routes and can no longer crash the app\n- Everything from 1.0.7 stays: missing video details heal themselves instead of staying blank forever\n- Everything from 1.0.6 stays: instant model pages from the on-phone cache, complete batches of 10, clean cover pictures, steady download sizes, the clear coloured update banner, and installing updates without the browser\n- Installs cleanly over your current version with no uninstall, thanks to permanent signing",
-  "download_url": "https://github.com/ahmed2252003/model-video-downloader-releases/releases/download/v1.0.8/ModelVideoDownloader.apk",
-  "size_bytes": 64981421,
+  "version": "1.0.9",
+  "notes": "What's new in 1.0.9:\n- Fixed: the download progress could show impossible numbers (131%, even 190146%) when the site reported a wrong tiny file size at the start \u2014 the shown size now follows the most believable figure and the percentage can never pass 99% while downloading (100% only when the download is truly complete)\n- Everything from 1.0.8 and 1.0.7 stays: reliable in-app installing, and missing video details that heal themselves instead of staying blank\n- Everything from 1.0.6 stays: instant model pages from the on-phone cache, complete batches of 10, clean cover pictures, and the clear coloured update banner\n- Installs cleanly over your current version with no uninstall, thanks to permanent signing",
+  "download_url": "https://github.com/ahmed2252003/model-video-downloader-releases/releases/download/v1.0.9/ModelVideoDownloader.apk",
+  "size_bytes": 64981533,
   "force": false
 }
