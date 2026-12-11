@@ -1,6 +1,6 @@
 {
   "version": "1.0.15",
-  "notes": "What's new in 1.0.15:\n- App lock: protect the app with your fingerprint, with a 4-digit PIN as fallback \u2014 turn it on in Settings under Security; the lock appears before anything else when the app opens, and again after a minute in the background\n- Rows that were still loading when you switched to another app now complete themselves when you come back, instead of staying \"...\"\n- Everything from 1.0.14 stays: direct in-app install, fingerprint (SHA-256) verification before Install, background update download in the notification shade",
+  "notes": "What's new in 1.0.15:\n- App lock: protect the app with your fingerprint, with a 4-digit PIN as fallback — turn it on in Settings under Security; the lock appears before anything else when the app opens, and again after a minute in the background\n- Rows that were still loading when you switched to another app now complete themselves when you come back, instead of staying \"...\"\n- Everything from 1.0.14 stays: direct in-app install, fingerprint (SHA-256) verification before Install, background update download in the notification shade",
   "download_url": "https://github.com/ahmed2252003/model-video-downloader-releases/releases/download/v1.0.15/ModelVideoDownloader.apk",
   "size_bytes": 65219513,
   "sha256": "52c4e20b3085d4c887226eb5864d318b52611207b55dd58865554008aa664ae1",
