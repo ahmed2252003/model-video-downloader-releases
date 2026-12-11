@@ -1,8 +1,8 @@
 {
-  "version": "1.0.12",
-  "notes": "What's new in 1.0.12:\n- Test update: this release exists to prove the new update system end to end on a real phone — background download in the notification shade, and fingerprint (SHA-256) verification that deletes and re-downloads a damaged file by itself\n- No feature changes: everything from 1.0.11 stays exactly as it is (fingerprint verification, resume pinning, background update download, honest percentages, self-healing video details)\n- Installs cleanly over your current version with no uninstall, thanks to permanent signing",
-  "download_url": "https://github.com/ahmed2252003/model-video-downloader-releases/releases/download/v1.0.12/ModelVideoDownloader.apk",
-  "size_bytes": 65004049,
-  "sha256": "0423f5f457efd5d82286586742a96a5cc3fc1f46f5eb9b71c963d6d0b965e721",
+  "version": "1.0.13",
+  "notes": "What's new in 1.0.13:\n- The in-app installer is rebuilt from the roots: the update is now handed to Android through the modern PackageInstaller session, streaming the verified file directly instead of asking another app to read it \u2014 the \"problem parsing the package\" failure is gone at its source\n- Everything from 1.0.12 and 1.0.11 stays: fingerprint (SHA-256) verification before Install, background update download in the notification shade, resume pinning, honest percentages, self-healing video details\n- Installs cleanly over your current version with no uninstall, thanks to permanent signing",
+  "download_url": "https://github.com/ahmed2252003/model-video-downloader-releases/releases/download/v1.0.13/ModelVideoDownloader.apk",
+  "size_bytes": 65006833,
+  "sha256": "46282f3ef5e07ea7aba7c14cf2b10dcef78e5e66ed8f2636a1293f17d65f4db6",
   "force": false
 }
