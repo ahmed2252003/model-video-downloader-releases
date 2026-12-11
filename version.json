@@ -1,8 +1,8 @@
 {
-  "version": "1.0.11",
-  "notes": "What's new in 1.0.11:\n- Every update download is now verified against its fingerprint (SHA-256) before it can be installed: if the file arrives damaged, it is deleted and downloaded again automatically — a corrupt update can never reach Install\n- An update file already on the phone from an earlier session is checked the same way before Install is offered\n- Resuming a video download now checks that the source is still the same file: if it changed, the download restarts cleanly from the beginning instead of growing into a damaged, oversized file\n- Everything from 1.0.10 stays: the update download continues in the background as a notification with live progress, Pause and Cancel, and resumes by itself if the connection drops\n- Everything from 1.0.9 stays: honest progress percentages that never pass 99% while downloading\n- Everything from 1.0.8 and 1.0.7 stays: reliable in-app installing, and missing video details that heal themselves instead of staying blank\n- Installs cleanly over your current version with no uninstall, thanks to permanent signing",
-  "download_url": "https://github.com/ahmed2252003/model-video-downloader-releases/releases/download/v1.0.11/ModelVideoDownloader.apk",
-  "size_bytes": 65001773,
-  "sha256": "cf3b9470224bf60b1184715d09a35dabfee99889d14f0ed9a9aed53c80da6ef3",
+  "version": "1.0.12",
+  "notes": "What's new in 1.0.12:\n- Test update: this release exists to prove the new update system end to end on a real phone — background download in the notification shade, and fingerprint (SHA-256) verification that deletes and re-downloads a damaged file by itself\n- No feature changes: everything from 1.0.11 stays exactly as it is (fingerprint verification, resume pinning, background update download, honest percentages, self-healing video details)\n- Installs cleanly over your current version with no uninstall, thanks to permanent signing",
+  "download_url": "https://github.com/ahmed2252003/model-video-downloader-releases/releases/download/v1.0.12/ModelVideoDownloader.apk",
+  "size_bytes": 65004049,
+  "sha256": "0423f5f457efd5d82286586742a96a5cc3fc1f46f5eb9b71c963d6d0b965e721",
   "force": false
 }
