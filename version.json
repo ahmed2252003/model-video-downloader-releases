@@ -1,8 +1,8 @@
 {
-  "version": "1.0.13",
-  "notes": "What's new in 1.0.13:\n- The in-app installer is rebuilt from the roots: the update is now handed to Android through the modern PackageInstaller session, streaming the verified file directly instead of asking another app to read it \u2014 the \"problem parsing the package\" failure is gone at its source\n- Everything from 1.0.12 and 1.0.11 stays: fingerprint (SHA-256) verification before Install, background update download in the notification shade, resume pinning, honest percentages, self-healing video details\n- Installs cleanly over your current version with no uninstall, thanks to permanent signing",
-  "download_url": "https://github.com/ahmed2252003/model-video-downloader-releases/releases/download/v1.0.13/ModelVideoDownloader.apk",
+  "version": "1.0.14",
+  "notes": "What's new in 1.0.14:\n- Test update: this release exists to prove the new in-app installer on your phone \u2014 download it from inside the app, and it should verify its fingerprint and install directly, with no \"problem parsing the package\"\n- No feature changes; everything from 1.0.13 stays: PackageInstaller install hand-off, fingerprint (SHA-256) verification before Install, background update download in the notification shade, resume pinning",
+  "download_url": "https://github.com/ahmed2252003/model-video-downloader-releases/releases/download/v1.0.14/ModelVideoDownloader.apk",
   "size_bytes": 65006833,
-  "sha256": "46282f3ef5e07ea7aba7c14cf2b10dcef78e5e66ed8f2636a1293f17d65f4db6",
+  "sha256": "8d30f683b50b7353ca26316f49a29d424baaa8c2681fe69ddc0e9b91f62fd9c6",
   "force": false
 }
